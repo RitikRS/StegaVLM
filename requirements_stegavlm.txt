@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+Pillow
+openpyxl
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+pytesseract
