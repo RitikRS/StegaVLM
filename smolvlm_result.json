@@ -1,0 +1,7 @@
+{
+    "image": "/Users/ashiskumarroutray/.cache/kagglehub/datasets/marcozuppelli/stegoimagesdataset/versions/2/test/test/stego/image_04550_eth_0.png",
+    "prompt": "Describe this image and identify any visible text.",
+    "response": " The image depicts a folder icon. The folder is labeled \"Folder\" in a stylized font. The folder is dark gray in color and has a simple, clean design. Inside the folder, there is a white icon of a cube. The cube is positioned centrally within the folder, and it appears to be a solid, three-dimensional shape. The cube is simple and minimalistic, with no additional decorations or embellishments.\n\nThe background of the folder is a solid dark gray color, which provides a stark contrast to the white cube icon. The folder's design is straightforward and uncluttered, making it easy to identify and use.\n\nThe image does not contain any additional elements such as text, images, or other objects",
+    "inference_time_seconds": 5.082,
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct"
+}
