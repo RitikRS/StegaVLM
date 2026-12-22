@@ -1,0 +1,19 @@
+{
+    "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+    "training_note": "Pilot image classification fine-tuning dataset. Validation and test splits retain their original distributions.",
+    "train": {
+        "benign": 10,
+        "stego": 10
+    },
+    "validation": {
+        "benign": 2000,
+        "stego": 6000
+    },
+    "test": {
+        "benign": 2000,
+        "stego": 6000
+    },
+    "training_images_selected": 20,
+    "validation_images": 8000,
+    "test_images": 8000
+}
